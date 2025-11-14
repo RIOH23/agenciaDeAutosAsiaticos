@@ -1,0 +1,10 @@
+thead {
+    background-color: lightskyblue;
+    color: yellow;
+    margin: 0;
+
+}
+
+thead :nth-child {
+    background-color: red;
+}
