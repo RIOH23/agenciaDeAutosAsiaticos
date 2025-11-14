@@ -2,7 +2,9 @@ thead {
     background-color: lightskyblue;
     color: yellow;
     margin: 0;
-
+    padding: 0;
+    text-align: center;
+    
 }
 
 thead :nth-child {
